@@ -128,6 +128,46 @@ ENTRADAS = [
 ''',
     },
     {
+        'slug': 'hablemos-pero-hablemos-juntos',
+        'titulo': 'Hablemos de tecnología, pero hablemos juntos',
+        'rubro': 'Carta del fundador',
+        'temas': ['comunidad'],
+        'extracto': 'En México se hace tecnología todos los días y en todas las industrias. El talento nunca ha sido el problema: lo que falta es conexión.',
+        'ponentes': [('Josué Madera', 'Fundador, Hablemos Tech · Director General, EnteraCloud')],
+        'autor': True,
+        'publicado': '2026-11-25',
+        'fuentes': [('vol-03', 3)],
+        'foto': ('/assets/img/revista-vol-03/josue-madera-retrato.jpg', 1600, 2092, '50% 15%',
+                 'Josué Madera, fundador y director editorial de Hablemos Tech.'),
+        'cuerpo': f'''
+<p>Si trabajas en TI, sabes que tu labor rara vez se ve, pero todo depende de ella. Con esa idea abre Josué Madera, fundador de Hablemos Tech y director general de EnteraCloud, la carta del Vol. 03: una revista para quienes hacen funcionar la tecnología en México, sin importar la industria.</p>
+<h2>Cuando todo funciona, nadie pregunta por qué</h2>
+<p>No importa si estás en una empresa de logística, en un hospital, en una cadena de retail, en una agencia automotriz, en una marca de belleza, en un gimnasio o en una planta de producción. Cuando algo falla, todos voltean a verte. Cuando todo funciona, nadie pregunta por qué.</p>
+<p>En México se hace tecnología todos los días, en todas las industrias y en empresas de todos los tamaños. Aun así, durante mucho tiempo esa historia casi no se contaba, o se contaba desde afuera, con casos de otros países y realidades que poco se parecen a las nuestras.</p>
+<h2>El talento nunca ha sido el problema</h2>
+<p>Después de años en la industria, Josué escribe que el talento nunca ha sido el problema: lo que falta es conexión. Responsables de TI en sectores completamente distintos enfrentan los mismos retos (seguridad, presupuesto, nube, inteligencia artificial, falta de personal) sin haberse conocido nunca. De esa observación nació todo lo demás.</p>
+{cita('Ningún profesional de TI debería enfrentar solo sus decisiones, sin importar la industria en la que esté.', 'Josué Madera')}
+<h2>Un mismo camino</h2>
+{pasos([
+    ('Foro de Tecnología MX.', 'Fabricantes, integradores, universidades y usuarios de tecnología se sientan en la misma mesa a hablar de lo que realmente está pasando en sus empresas.'),
+    ('ALTI.', 'La Alianza de Líderes en Tecnología e Innovación: un espacio entre pares para quienes toman decisiones de TI, sin presentaciones comerciales de por medio.'),
+    ('Mentor ALTI.', 'Para que ese conocimiento circule todos los meses, no solo en un evento al año.'),
+    ('INDEX Zona Costa.', 'Para llevar la inteligencia artificial del discurso a la realidad de las empresas.'),
+    ('Tech & Wine Fest.', 'La confirmación de que las mejores conversaciones suceden cuando la gente baja la guardia.'),
+    ('EnteraCloud y Purple AI.', 'La operación diaria: los proyectos reales que a veces salen perfectos y a veces enseñan más cuando no.'),
+])}
+<p>Ninguno de estos esfuerzos es un proyecto suelto. Todos responden a una misma convicción: un país avanza más rápido cuando su comunidad tecnológica se conoce, colabora y comparte lo que sabe. De ALTI escribe Christian Picos en {enlace('construyendo-el-ecosistema', 'Construyendo el ecosistema')}, y la primera sesión de Mentor ALTI está en {enlace('resolver-mejor', 'Resolver mejor')}.</p>
+<h2>La revista no es mía: es de ustedes</h2>
+<p>La revista es el siguiente paso de ese camino. Si tienen un proyecto que contar, una lección aprendida o una pregunta que nadie se ha atrevido a hacer, este es su lugar. Escriban, propongan, cuestionen.</p>
+{caja('En estas páginas van a encontrar', [
+    'Casos reales de empresas mexicanas de todos los sectores.',
+    'Las voces de líderes de TI que están tomando decisiones difíciles.',
+    'Tendencias aterrizadas a nuestra realidad, sin traducciones forzadas.',
+])}
+<p>Bienvenidos a esta tercera edición. Bienvenidos a la conversación. Hablemos tech.</p>
+''',
+    },
+    {
         'slug': 'octubre-negro',
         'titulo': 'Octubre negro',
         'rubro': 'Ciberseguridad',
@@ -836,7 +876,7 @@ POR_SLUG = {p['slug']: p for p in ENTRADAS}
 INICIO_DESTACADA = 'catorce-anos-invisible'
 INICIO_RECIENTES = ['octubre-negro', 'construyendo-el-ecosistema',
                     'resolver-mejor', 'perspectivas-baja-innovation-day']
-INICIO_CARRUSEL = ['el-codigo-que-no-escribiste', 'lo-que-de-verdad-cuesta-un-token',
+INICIO_CARRUSEL = ['hablemos-pero-hablemos-juntos', 'el-codigo-que-no-escribiste', 'lo-que-de-verdad-cuesta-un-token',
                    'respaldar-no-es-recuperar', 'la-ia-no-alucina-miente', 'la-receta-de-un-agente',
                    'tecnologia-que-no-estorba', 'la-impresora-es-un-endpoint', 'ti-es-el-negocio',
                    'de-camaras-a-neuronas-digitales', 'proteger-el-dato-donde-este',
