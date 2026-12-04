@@ -1,20 +1,4 @@
 @font-face {
-  font-family: 'Gotham';
-  src: url('../assets/fonts/gotham-medium.woff2') format('woff2');
-  font-weight: 500;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Gotham';
-  src: url('../assets/fonts/gotham-bold.woff2') format('woff2');
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
   font-family: 'Schibsted Grotesk';
   src: url('../assets/fonts/schibsted-grotesk-latin-wght-normal.woff2') format('woff2-variations');
   font-weight: 100 900;
@@ -99,7 +83,7 @@
   --menu-atenuado: 0.22;
 
   /* Familias */
-  --font-display: 'Gotham', 'Helvetica Neue', Arial, sans-serif;
+  --font-display: 'Helvetica Neue', Arial, sans-serif;
   --font-ui: Helvetica, 'Helvetica Neue', Arial, sans-serif;
   --font-mono: 'Geist Mono', ui-monospace, monospace;
   --font-editorial: 'Instrument Serif', Georgia, 'Times New Roman', serif;
@@ -5665,6 +5649,10 @@ a.revista-portada {
   color: var(--tenue);
   text-decoration: none;
   transition: color 200ms ease;
+}
+
+.pie__enlace[hidden] {
+  display: none;
 }
 
 .pie__enlace:hover,

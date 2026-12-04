@@ -27,7 +27,7 @@
 
 :root {
   /* Familias */
-  --font-display: 'Gotham', 'Schibsted Grotesk', 'Helvetica Neue', Arial, sans-serif;
+  --font-display: 'Schibsted Grotesk', 'Helvetica Neue', Arial, sans-serif;
   --font-ui: 'Schibsted Grotesk', 'Helvetica Neue', Arial, sans-serif;
   --font-mono: 'Geist Mono', ui-monospace, 'SF Mono', Menlo, monospace;
 
